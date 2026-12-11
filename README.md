@@ -6,7 +6,7 @@
 
 - <b>Final Year Project:</b>
   Correlations between Dynamical Dark Energy and Neutrino Parameters
-  [FYP_Preprint](https://arxiv.org/abs/2610.34445)
+  [ApJL](https://iopscience.iop.org/article/10.3847/2041-8213/aec5ee)
   - Modified an existing likelihood pipeline in Python to fit a multi-parameter model to multiple observational datasets using Bayesian inference and Markov Chain Monte Carlo (MCMC)
   - Executed MCMC runs in parallel using mpirun and analysed posterior distributions and parameter correlations using GetDist
   - Submitted as first author to The Astrophysical Journal Letters (ApJL)
