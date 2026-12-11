@@ -9,7 +9,7 @@
   [ApJL](https://iopscience.iop.org/article/10.3847/2041-8213/aec5ee)
   - Modified an existing likelihood pipeline in Python to fit a multi-parameter model to multiple observational datasets using Bayesian inference and Markov Chain Monte Carlo (MCMC)
   - Executed MCMC runs in parallel using mpirun and analysed posterior distributions and parameter correlations using GetDist
-  - Submitted as first author to The Astrophysical Journal Letters (ApJL)
+  - First-author publication in The Astrophysical Journal Letters (ApJL)
 
 - <b>University of Tokyo Research Internship Program:</b>
   Energy, Direction and Vertex Reconstruction for a Proposed Water Cherenkov Neutrino Detector at Oak Ridge National Laboratory [UTRIP report](https://www.s.u-tokyo.ac.jp/en/utrip/archive/2024/research-projects/pdf/01.pdf)
