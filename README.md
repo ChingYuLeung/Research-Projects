@@ -1,7 +1,7 @@
 <h2>Graduate Research Project:</h2>
 
 - <b>Master's Dissertation:</b>
-  - Studying galaxy-galaxy-galaxy lensing filter-squared bispectrum method together with perturbation theory and the halo model
+  - Studying filter-squared bispectrum method with the halo model using galaxy clustering and galaxy lensing data
 
 <h2>Undergraduate Research Projects:</h2>
 
